@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://consult.digigrowsherine.com"),
   title: "Free AI Marketing Consultation | DigiGrow Sherine",
   description: "Book a free one-to-one AI marketing consultation and receive a customised marketing plan for your business.",
+  alternates: { canonical: "/" },
   icons: {
     icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
     shortcut: "/favicon.svg",

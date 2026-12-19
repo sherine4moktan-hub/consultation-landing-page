@@ -95,7 +95,24 @@ export default function ConsultationForm() {
   const [errors, setErrors] = useState<FieldErrors>({});
 
   useEffect(() => {
-    installFlodeskHandler();
+    const formRoot = document.querySelector(ROOT_SELECTOR);
+    if (!formRoot || !("IntersectionObserver" in window)) {
+      installFlodeskHandler();
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          installFlodeskHandler();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "500px 0px" },
+    );
+    observer.observe(formRoot);
+
+    return () => observer.disconnect();
   }, []);
 
   const setField = (field: keyof FormValues) => (event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {

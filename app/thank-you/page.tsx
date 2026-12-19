@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import { ArrowLeft, Check, MessageCircle } from "lucide-react";
 
-export const metadata: Metadata = { title: "Thank You | DigiGrow Sherine", robots: { index: false, follow: false } };
+export const metadata: Metadata = {
+  title: "Thank You | DigiGrow Sherine",
+  description: "Your free DigiGrow Sherine consultation request has been received. Contact us on WhatsApp to plan your one-to-one call.",
+  alternates: { canonical: "/thank-you" },
+  robots: { index: false, follow: false },
+};
 
 const whatsappMessage = "Hi, I just submitted the form for the Free Digital Marketing Consultation. I'd like to know the next steps.";
 const whatsappUrl = `https://wa.me/9779747811193?text=${encodeURIComponent(whatsappMessage)}`;
@@ -12,7 +17,7 @@ export default function ThankYouPage() {
     <main className="thank-you-page">
       <header className="site-header">
         <div className="site-header-inner">
-          <a href="/" aria-label="DigiGrow Sherine home"><img src="/logo.svg" alt="DigiGrow Sherine" className="brand-logo" /></a>
+          <a href="/" aria-label="DigiGrow Sherine home"><img src="/logo.svg" alt="DigiGrow Sherine" width={2014} height={781} className="brand-logo" /></a>
           <a className="back-link" href="/"><ArrowLeft size={16} /> Back to landing page</a>
         </div>
       </header>
@@ -28,6 +33,7 @@ export default function ThankYouPage() {
             <iframe
               src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId}?rel=0`}
               title="DigiGrow Sherine welcome video"
+              loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen

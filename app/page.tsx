@@ -29,7 +29,7 @@ export default function Home() {
       <header className="site-header">
         <div className="site-header-inner">
           <a href="#top" aria-label="DigiGrow Sherine home">
-            <img src="/logo.svg" alt="DigiGrow Sherine" className="brand-logo" />
+            <img src="/logo.svg" alt="DigiGrow Sherine" width={2014} height={781} className="brand-logo" />
           </a>
           <nav className="quick-nav" aria-label="Jump to page section">
             <a href="#problem">Problem</a>
@@ -149,7 +149,41 @@ export default function Home() {
         </div>
       </section>
 
-      <footer><img src="/logo.svg" alt="DigiGrow Sherine" /><p>AI-powered digital marketing clarity for growing businesses in Nepal.</p></footer>
+      <footer><img src="/logo.svg" alt="DigiGrow Sherine" width={2014} height={781} /><p>AI-powered digital marketing clarity for growing businesses in Nepal.</p></footer>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Organization",
+                "@id": "https://consult.digigrowsherine.com/#organization",
+                name: "DigiGrow Sherine",
+                url: "https://consult.digigrowsherine.com/",
+                logo: "https://consult.digigrowsherine.com/logo.png",
+                contactPoint: {
+                  "@type": "ContactPoint",
+                  telephone: "+9779747811193",
+                  contactType: "customer support",
+                  areaServed: "NP",
+                },
+              },
+              {
+                "@type": "Service",
+                "@id": "https://consult.digigrowsherine.com/#consultation",
+                name: "Free AI Marketing Consultation",
+                serviceType: "AI-powered digital marketing consultation",
+                description: "A free one-to-one marketing consultation for small and medium businesses in Nepal, with a customised marketing plan in PDF format.",
+                provider: { "@id": "https://consult.digigrowsherine.com/#organization" },
+                areaServed: { "@type": "Country", name: "Nepal" },
+                audience: { "@type": "BusinessAudience", audienceType: "Small and medium business owners" },
+                offers: { "@type": "Offer", price: 0, priceCurrency: "NPR" },
+              },
+            ],
+          }),
+        }}
+      />
     </main>
   );
 }

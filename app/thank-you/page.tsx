@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowLeft, Check, MessageCircle } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, MessageCircle } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Thank You | DigiGrow Sherine",
@@ -28,6 +28,12 @@ export default function ThankYouPage() {
             <p className="section-label">REQUEST RECEIVED</p>
             <h1><span>Congratulations!</span><span>You&apos;re one step closer.</span></h1>
             <p className="thank-you-lead">Thank you for taking the first step to grow your business online.</p>
+            <div className="booking-next-step">
+              <p>Thank you! Your next step is to choose a time for your free consultation.</p>
+              <a className="primary-button calendly-button" href="https://calendly.com/hello-digigrowsherine/free-digital-marketing-consultation" target="_blank" rel="noopener noreferrer">
+                Choose Your Time <ArrowRight size={18} aria-hidden="true" />
+              </a>
+            </div>
           </div>
           <div className="video-wrap">
             <iframe

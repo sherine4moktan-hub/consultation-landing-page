@@ -186,6 +186,9 @@ footer p { margin: 13px 0 0; color: rgba(5,17,16,.5); font-size: 12px; }
 .thank-you-copy h1 span { display: block; }
 .thank-you-copy h1 span:last-child { margin-top: 6px; color: var(--teal); font-size: .78em; }
 .thank-you-lead { max-width: 620px; margin: 18px auto 0; color: rgba(5,17,16,.64); font-size: 18px; line-height: 1.6; }
+.booking-next-step { display: grid; justify-items: center; gap: 15px; margin-top: 24px; }
+.booking-next-step p { max-width: 590px; margin: 0; font-size: clamp(18px, 2vw, 22px); line-height: 1.4; font-weight: 700; }
+.calendly-button { min-width: 245px; min-height: 56px; padding-inline: 30px; }
 .video-wrap { width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid rgba(5,96,93,.15); border-radius: 25px; background: var(--ink); box-shadow: 0 24px 60px rgba(5,17,16,.15); }
 .video-wrap iframe { width: 100%; height: 100%; border: 0; }
 .thank-you-copy { animation: fade-up .7s .1s ease-out both; }
@@ -253,6 +256,7 @@ footer p { margin: 13px 0 0; color: rgba(5,17,16,.5); font-size: 12px; }
   .thank-you-shell { width: calc(100% - 30px); min-height: calc(100svh - 64px); padding: 44px 0 60px; }
   .thank-you-grid { gap: 32px; }
   .thank-you-copy h1 { font-size: clamp(42px, 12vw, 56px); }
+  .calendly-button { width: 100%; }
   .video-wrap { border-radius: 20px; }
   .whatsapp-button { width: 100%; }
 }
